@@ -1,0 +1,13 @@
+[package]
+name = "y2026"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "day01"
+path = "day01.rs"
+
+[dependencies]
+libadventofcode = { path = "../utils/" }
