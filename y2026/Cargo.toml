@@ -9,5 +9,9 @@ publish.workspace = true
 name = "day01"
 path = "day01.rs"
 
+[[bin]]
+name = "day02"
+path = "day02.rs"
+
 [dependencies]
 libadventofcode = { path = "../utils/" }
